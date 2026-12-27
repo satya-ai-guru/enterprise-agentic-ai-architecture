@@ -10,7 +10,7 @@
 
 ## Overview
 
-**Enterprise Agentic AI Architecture** is a complete **46-chapter, 12-part interactive living book** (plus Preface & Introduction, Book Blueprint, and Master Observability & KPI Reference = **49 standalone documents**, **304,000+ words**, **343 architectural diagrams**) covering every engineering layer required to take enterprise AI agents from prototype to governed, measurable, multi-cloud production.
+**Enterprise Agentic AI Architecture** is a complete **46-chapter, 12-part interactive living book** (plus Preface & Introduction, Book Blueprint, and Master Observability & KPI Reference = **49 standalone documents**, **304,000+ words**, **349 architectural diagrams**) covering every engineering layer required to take enterprise AI agents from prototype to governed, measurable, multi-cloud production.
 
 ### Key Interactive Capabilities
 
@@ -23,7 +23,7 @@
   3. **Live Agent Execution, Policy Guardrail & OpenTelemetry Trace Simulator** (step through Release Readiness HITL approvals & blocked Indirect Prompt Injection defenses)
   4. **Six-Level Agent Evaluation & CI/CD Quality Gate Workbench** (test non-compensatory safety/tool release floors and LLM-Judge vs. Human SME Cohen's κ calibration)
   5. **Enterprise Maturity Self-Assessment & FinOps Unit Economics Calculator** (Level 1–5 bottleneck maturity assessment + Cost per Verified Outcome & model routing ROI modeling)
-- **343 Zoomable Architectural Diagrams:** Full Visual Architecture Atlas searchable by Part, chapter, and figure caption.
+- **349 Zoomable Architectural Diagrams:** Full Visual Architecture Atlas searchable by Part, chapter, and figure caption.
 - **64 Verified Deep-Dive Resources (AWS · Azure · GCP · YouTube · Industry):** Official AWS Well-Architected & Bedrock AgentCore docs, Microsoft Azure Architecture Center & Foundry docs, Google Cloud Vertex AI / ADK / A2A docs, conference YouTube sessions, Anthropic engineering research, OpenTelemetry GenAI conventions, OWASP Top 10 for Agentic Applications, Temporal, LangGraph, and FinOps Foundation guides.
 
 ---

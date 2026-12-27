@@ -659,15 +659,15 @@ QUIZZES_PART_2 = {
             "explanation": "Production telemetry drives continuous discovery, while actual prompt, retrieval, tool, and model changes remain auditable, tested, and rollback-safe."
         },
         {
-            "q": "What are the Four Dimensions of Agentic Drift that continuous learning pipelines must monitor?",
+            "q": "Which three interrelated forms of drift does Section 39.7 require enterprise learning loops to monitor continuously?",
             "options": [
-                "CPU, memory, disk, and network drift",
-                "Model/Provider drift, Knowledge/Corpus drift, Tool/Environment schema drift, and Evaluator/Intent drift",
-                "CSS, HTML, JS, and browser drift",
-                "Marketing, pricing, hiring, and office drift"
+                "CPU, disk, and network drift",
+                "Behavior drift (agent/model/tool changes), Data/context drift (shifting inputs and enterprise corpora), and Evaluation drift (graders diverging from real human and business standards)",
+                "CSS, HTML, and browser drift",
+                "Marketing, pricing, and hiring drift"
             ],
             "answer": 1,
-            "explanation": "Agents degrade silently whenever upstream models, documents, APIs, user intents, or LLM-judge calibrations shift—requiring dedicated sensors and graduated containment."
+            "explanation": "Monitoring behavior, data, and evaluation drift together ensures production degradation is detected early—even when infrastructure metrics look healthy and automated judges themselves begin to lose calibration."
         },
         {
             "q": "Why should engineering teams diagnose failures with a root-cause taxonomy before patching system prompts?",
