@@ -167,9 +167,12 @@ figure.book-figure {
   page-break-inside: avoid;
 }
 figure.book-figure img {
+  width: auto;
+  height: auto;
   max-width: 100%;
   max-height: 4.3in;
   object-fit: contain;
+  display: block;
   margin: 0 auto;
   background: #ffffff;
 }

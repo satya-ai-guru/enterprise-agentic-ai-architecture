@@ -20,7 +20,7 @@ export const FigureLightbox: React.FC<{
           <img
             src={figure.src}
             alt={figure.caption}
-            style={{ maxHeight: '72vh', margin: '0 auto', borderRadius: 8, background: '#ffffff', padding: 8, border: '1px solid var(--border)' }}
+            style={{ width: 'auto', maxWidth: '100%', height: 'auto', maxHeight: '74vh', objectFit: 'contain', margin: '0 auto', borderRadius: 8, background: '#ffffff', padding: 8, border: '1px solid var(--border)' }}
           />
           <p style={{ marginTop: 14, fontSize: '0.9rem', color: 'var(--ink-secondary)', maxWidth: 880, marginInline: 'auto' }}>
             {figure.caption}
