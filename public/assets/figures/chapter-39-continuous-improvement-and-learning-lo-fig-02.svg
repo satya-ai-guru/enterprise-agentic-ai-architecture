@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="Figure 39.2 Four Dimensions of Agentic Drift and Automated Containment">
+  <defs>
+    <marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#17365D"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="540" rx="12" fill="#FAF8F3"/>
+  <rect x="24" y="20" width="1152" height="500" rx="10" fill="none" stroke="#D9D3C7" stroke-width="1.5"/>
+
+  <text x="52" y="56" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#17365D">Figure 39.2  The Four Dimensions of Agentic Drift &amp; Automated Containment</text>
+  <text x="52" y="80" font-family="system-ui, sans-serif" font-size="13" fill="#4A5D73">Why static agent deployments degrade over time—and how continuous drift monitors trigger governed remediation workflows</text>
+
+  <!-- 4 Drift Sources -->
+  <g font-family="system-ui, sans-serif">
+    <rect x="52" y="108" width="256" height="90" rx="8" fill="#FFFFFF" stroke="#17365D" stroke-width="1.6"/>
+    <text x="68" y="132" font-size="12.5" font-weight="700" fill="#17365D">1. Model &amp; Provider Drift</text>
+    <text x="68" y="152" font-size="11.5" fill="#44566A">Silent checkpoint updates, safety</text>
+    <text x="68" y="169" font-size="11.5" fill="#44566A">tuning shifts, latency variance,</text>
+    <text x="68" y="186" font-size="11.5" fill="#44566A">tool-calling syntax regressions</text>
+
+    <rect x="52" y="210" width="256" height="90" rx="8" fill="#FFFFFF" stroke="#1B7F8E" stroke-width="1.6"/>
+    <text x="68" y="234" font-size="12.5" font-weight="700" fill="#1B7F8E">2. Knowledge &amp; Corpus Drift</text>
+    <text x="68" y="254" font-size="11.5" fill="#44566A">Stale policies, broken doc syncs,</text>
+    <text x="68" y="271" font-size="11.5" fill="#44566A">embedding index staleness,</text>
+    <text x="68" y="288" font-size="11.5" fill="#44566A">conflicting enterprise SOPs</text>
+
+    <rect x="52" y="312" width="256" height="90" rx="8" fill="#FFFFFF" stroke="#C08234" stroke-width="1.6"/>
+    <text x="68" y="336" font-size="12.5" font-weight="700" fill="#A0661E">3. Tool &amp; Environment Drift</text>
+    <text x="68" y="356" font-size="11.5" fill="#44566A">Upstream API schema changes,</text>
+    <text x="68" y="373" font-size="11.5" fill="#44566A">MCP server contract updates,</text>
+    <text x="68" y="390" font-size="11.5" fill="#44566A">RBAC/entitlement migrations</text>
+
+    <rect x="52" y="414" width="256" height="90" rx="8" fill="#FFFFFF" stroke="#7A3E48" stroke-width="1.6"/>
+    <text x="68" y="438" font-size="12.5" font-weight="700" fill="#7A3E48">4. Evaluator &amp; Intent Drift</text>
+    <text x="68" y="458" font-size="11.5" fill="#44566A">LLM-judge calibration decay,</text>
+    <text x="68" y="475" font-size="11.5" fill="#44566A">new user task distributions,</text>
+    <text x="68" y="492" font-size="11.5" fill="#44566A">Goodhart gaming of proxy KPIs</text>
+  </g>
+
+  <!-- Connectors to Detector -->
+  <line x1="308" y1="153" x2="390" y2="275" stroke="#17365D" stroke-width="1.8" marker-end="url(#a2)"/>
+  <line x1="308" y1="255" x2="390" y2="290" stroke="#1B7F8E" stroke-width="1.8" marker-end="url(#a2)"/>
+  <line x1="308" y1="357" x2="390" y2="315" stroke="#C08234" stroke-width="1.8" marker-end="url(#a2)"/>
+  <line x1="308" y1="459" x2="390" y2="335" stroke="#7A3E48" stroke-width="1.8" marker-end="url(#a2)"/>
+
+  <!-- Central Detection Hub -->
+  <rect x="396" y="198" width="320" height="214" rx="10" fill="#17365D"/>
+  <text x="556" y="230" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">DRIFT &amp; ANOMALY DETECTION ENGINE</text>
+  <rect x="418" y="246" width="276" height="44" rx="6" fill="#234A78"/>
+  <text x="556" y="264" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#FAF8F3">Canary Probe Suite (Scheduled)</text>
+  <text x="556" y="281" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#C9DCEB">Fixed golden prompts run hourly/daily</text>
+
+  <rect x="418" y="300" width="276" height="44" rx="6" fill="#234A78"/>
+  <text x="556" y="318" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#FAF8F3">Live Statistical Shift Monitors</text>
+  <text x="556" y="335" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#C9DCEB">PSI on embeddings, tool error spikes, cost/task</text>
+
+  <rect x="418" y="354" width="276" height="44" rx="6" fill="#234A78"/>
+  <text x="556" y="372" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#FAF8F3">Judge-vs-Human Calibration Audit</text>
+  <text x="556" y="389" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#C9DCEB">Weekly Cohen's κ &amp; stratified SME review</text>
+
+  <!-- Connectors to Actions -->
+  <line x1="716" y1="250" x2="796" y2="175" stroke="#17365D" stroke-width="2" marker-end="url(#a2)"/>
+  <line x1="716" y1="305" x2="796" y2="305" stroke="#17365D" stroke-width="2" marker-end="url(#a2)"/>
+  <line x1="716" y1="360" x2="796" y2="435" stroke="#17365D" stroke-width="2" marker-end="url(#a2)"/>
+
+  <!-- Three Graduated Response Tiers -->
+  <g font-family="system-ui, sans-serif">
+    <rect x="802" y="114" width="346" height="112" rx="8" fill="#FFF8EC" stroke="#C08234" stroke-width="1.6"/>
+    <text x="820" y="139" font-size="12.5" font-weight="700" fill="#8C5312">TIER 1 — ADVISORY &amp; QUEUEING</text>
+    <text x="820" y="160" font-size="11.5" fill="#4A3A28">• Minor latency/token drift (&lt;10%)</text>
+    <text x="820" y="178" font-size="11.5" fill="#4A3A28">• Auto-tag traces for next sprint eval curation</text>
+    <text x="820" y="196" font-size="11.5" fill="#4A3A28">• Notify agent product owner &amp; platform SRE</text>
+
+    <rect x="802" y="246" width="346" height="118" rx="8" fill="#EBF6F7" stroke="#1B7F8E" stroke-width="1.6"/>
+    <text x="820" y="271" font-size="12.5" font-weight="700" fill="#125D68">TIER 2 — AUTONOMY THROTTLING</text>
+    <text x="820" y="292" font-size="11.5" fill="#29484D">• Groundedness drop or tool-failure spike</text>
+    <text x="820" y="310" font-size="11.5" fill="#29484D">• Automatically raise HITL approval threshold</text>
+    <text x="820" y="328" font-size="11.5" fill="#29484D">• Route traffic to pinned fallback model</text>
+    <text x="820" y="346" font-size="11.5" fill="#29484D">• Trigger shadow replay of golden benchmark</text>
+
+    <rect x="802" y="384" width="346" height="114" rx="8" fill="#FDF1F2" stroke="#9B2C3B" stroke-width="1.6"/>
+    <text x="820" y="409" font-size="12.5" font-weight="700" fill="#8A1F2D">TIER 3 — CIRCUIT BREAKER &amp; ROLLBACK</text>
+    <text x="820" y="430" font-size="11.5" fill="#4E252A">• Policy violation, PII leakage, or SLA breach</text>
+    <text x="820" y="448" font-size="11.5" fill="#4E252A">• Immediate rollback to last signed artifact</text>
+    <text x="820" y="466" font-size="11.5" fill="#4E252A">• Quarantine offending tool or corpus partition</text>
+    <text x="820" y="484" font-size="11.5" fill="#4E252A">• Open Sev-1 incident &amp; mandatory post-mortem</text>
+  </g>
+</svg>
